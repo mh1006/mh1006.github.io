@@ -1,12 +1,17 @@
 +++
 title = "Slime Strategy"
+subtitle = "Video Game Making · 🏆 1st of 12 teams"
 icon = "fa-solid fa-chess-knight"
-description = "Seize Strategy Moments in Your Hectic Life!"
+description = "A story-driven strategy game you can learn in 5 minutes and finish in 30, made for players with little free time."
 startDate = "2022-11-01"
 endDate = "2023-01-01"
-github = "https://github.com/mh1006/Slime-Strategy"
+repo = "https://github.com/mh1006/Slime-Strategy"
+repoLabel = "GitHub"
 demo = "https://www.youtube.com/watch?si=kldGSsNg9DvH3vXI&v=2sHQX9ODHoI&feature=youtu.be"
+stack = ["Unity", "C#"]
 +++
+
+<p class="eyebrow text-accent">Seize Strategy Moments in Your Hectic Life!</p>
 
 ## Product Overview
 Many strategy games on the market either require significant time investment or are overly simplistic. As a result, people with limited time often choose other game genres for relaxation, leading them to avoid strategy games altogether.

@@ -16,7 +16,7 @@ theme = "minimal-black"
 
 [params]
   brand = "Ming-Hua Hsieh"
-  description = "A software developer focusing on user experience."
+  description = "Ming-Hua Hsieh – HCI designer and developer. Portfolio of tangible interaction, HRI and prototyping projects."
 
   # Favicon - Place your favicon files in /static/ directory
   # Supported formats: .ico, .png, .svg
@@ -234,6 +234,11 @@ theme = "minimal-black"
     label = "LinkedIn"
     url = "https://www.linkedin.com/in/ming-hua-hsieh-56b91521a/"
     icon = "fa-brands fa-linkedin-in"
+
+  [[params.social]]
+    label = "Email"
+    url = "mailto:minghuah1006@gmail.com"
+    icon = "fa-regular fa-envelope"
 
   # Analytics Configuration
   [params.analytics]

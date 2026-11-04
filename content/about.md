@@ -1,6 +1,6 @@
 +++
 title = "About Me"
-subtitle = "Software Engineer | User Experience Engineer"
+subtitle = "HCI Designer & Developer"
 layout = "about"  # or "about-alternative"
 +++
 

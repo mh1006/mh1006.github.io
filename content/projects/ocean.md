@@ -1,13 +1,18 @@
 +++
 title = "Ocean"
+subtitle = "OpenHCI'23 · 🏆 Best Research Award"
 icon = "fa-solid fa-water"
-description = "Experience Focused Learning Like Never Before!"
+description = "An interactive device that reduces anxiety from notification interruptions, helping users stay focused without missing what matters."
 startDate = "2023-07-01"
 endDate = "2023-08-01"
-github = "https://github.com/mh1006/Ocean"
+repo = "https://github.com/mh1006/Ocean"
+repoLabel = "GitHub"
 tags = ["product", "portfolio"]
 demo = "https://www.youtube.com/watch?v=FNhloKeGAKA"
+stack = ["Arduino", "Sensors", "User research"]
 +++
+
+<p class="eyebrow text-accent">Experience Focused Learning Like Never Before!</p>
 
 ## Product Overviews
 In modern society, phone notifications frequently disrupt our concentration and can even affect our emotional well-being. This constant stream of alerts not only diverts our attention but also results in decreased productivity. Conversely, missing important messages often leads to feelings of anxiety. Therefore, it is essential to find an effective way to achieve balance.

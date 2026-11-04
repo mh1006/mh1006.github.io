@@ -1,13 +1,18 @@
 +++
 title = "Cailar & Carla"
+subtitle = "Bachelor graduation project · 🏆 Honorable Mention"
 startDate = "2020-09-01"
 endDate = "2021-12-07"
 icon = "fa-solid fa-palette"
-description = "Make every corner a space for exploring colors!"
-github = "https://github.com/mh1006/Cailar-and-Carla"
+description = "A tangible color-learning product for children, combining a color sensor, a picture book and a mobile app."
+repo = "https://github.com/mh1006/Cailar-and-Carla"
+repoLabel = "GitHub"
+stack = ["ESP32", "Color sensor", "Flutter"]
 tags = ["design", "portfolio"]
 featured = true
 +++
+
+<p class="eyebrow text-accent">Make every corner a space for exploring colors!</p>
 
 ## Product Overview
 

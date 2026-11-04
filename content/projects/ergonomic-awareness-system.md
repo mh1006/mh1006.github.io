@@ -1,10 +1,13 @@
 +++
-title = 'Wearable Risk Awareness System'
+title = 'Ergonomic Risk Awareness System'
+subtitle = "Pervasive Computing · 🏆 Best Pervasive System"
 icon = "fa-solid fa-shirt"
-description = "A sensor-based wearable system that helps workers recognize ergonomic risks through real-time feedback."
+description = "A sensor-based wearable that detects risky postures in real time and alerts workers only when truly necessary."
 startDate = "2026-02-19"
 endDate = "2026-04-24"
-github = "https://github.com/Noisyboy-9/ergonomic_pose_detector"
+repo = "https://github.com/Noisyboy-9/ergonomic_pose_detector"
+repoLabel = "GitHub"
+stack = ["Wearable design", "Fabrication", "Data collection"]
 +++
 
 ## Project Overview
@@ -169,5 +172,3 @@ This project received the **Best Pervasive System** of the Pervasive Computing c
 * **Institution**: University of Twente (UT), Enschede, the Netherlands
 
 ![Certificate](/image/RiskAwarenessWearable/Certificate.jpg)
-
-[Explore the Code on GitHub](https://github.com/Noisyboy-9/ergonomic_pose_detector)
