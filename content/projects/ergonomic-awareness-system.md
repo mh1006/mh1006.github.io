@@ -3,21 +3,28 @@ title = 'Ergonomic Risk Awareness System'
 subtitle = "Pervasive Computing · 🏆 Best Pervasive System"
 icon = "fa-solid fa-shirt"
 description = "A sensor-based wearable that detects risky postures in real time and alerts workers only when truly necessary."
+role = "Research, concept development and vest design."
 startDate = "2026-02-19"
 endDate = "2026-04-24"
 repo = "https://github.com/Noisyboy-9/ergonomic_pose_detector"
 repoLabel = "GitHub"
 stack = ["Wearable design", "Fabrication", "Data collection"]
-deskOrder = 4
-cover = "/image/RiskAwarenessWearable/vestFront.jpg"
+deskOrder = 3
+cover = "/image/RiskAwarenessWearable/vestBack.jpg"
 
 [[versions]]
 image = "/image/RiskAwarenessWearable/vestIdea.jpg"
 label = "First Prototype"
 note = "Initial setup with exposed wires."
 [[versions]]
+image = "/image/RiskAwarenessWearable/vestBack.jpg"
+label = "Vest Back"
+step = 2
+note = "Hardware fully integrated."
+[[versions]]
 image = "/image/RiskAwarenessWearable/vestFront.jpg"
 label = "Vest Front"
+step = 2
 note = "Adjustable and easy to wear."
 +++
 

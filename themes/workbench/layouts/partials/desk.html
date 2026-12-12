@@ -1,17 +1,17 @@
 {{/* Home: a workshop. Wall (pegboard, me, link tags) on top, big bench with the finished pieces below. */}}
 {{ $slots := slice
-  (dict "x" 9 "y" 10 "w" 20 "r" -4)
-  (dict "x" 40 "y" 7 "w" 20 "r" 2)
-  (dict "x" 71 "y" 11 "w" 20 "r" 4)
-  (dict "x" 11 "y" 52 "w" 20 "r" 3)
-  (dict "x" 41 "y" 54 "w" 20 "r" -2)
-  (dict "x" 70 "y" 51 "w" 20 "r" -3)
+  (dict "x" 9 "y" 7 "w" 20 "r" -3)
+  (dict "x" 40 "y" 5 "w" 20 "r" 2)
+  (dict "x" 71 "y" 8 "w" 20 "r" 3)
+  (dict "x" 13 "y" 55 "w" 17 "r" 3)
+  (dict "x" 42 "y" 57 "w" 17 "r" -2)
+  (dict "x" 70 "y" 54 "w" 17 "r" -3)
 }}
 {{ $pages := where site.RegularPages "Section" "projects" }}
 {{ $pages = sort $pages "Params.deskOrder" }}
 
 <div class="studio">
-  <div class="me draggable" role="button" tabindex="0" aria-label="Say hi to Ming-Hua (click me, or drag me around)">
+  <div class="me draggable" role="button" tabindex="0" aria-label="Say hi to Minna (click me, or drag me around)">
     <div class="me-inner">
       <div class="me-photo"><img src="{{ partial "imgurl.html" (dict "src" "/icons/photo-head.png" "width" 400) }}" alt="{{ site.Params.name }}" draggable="false"></div>
       <svg class="me-body" viewBox="0 0 170 460" aria-hidden="true">
@@ -21,6 +21,7 @@
           <path d="M156,50 C176,78 196,86 214,80" fill="none" stroke="#f0c8a4" stroke-width="15" stroke-linecap="round"/>
           <circle cx="221" cy="78" r="11" fill="#f0c8a4"/>
         </g>
+        <path d="M34,160 L138,160 L136,196 L36,196 Z" fill="#46536b"/>
         <path d="M34,166 L44,440 L78,440 L86,178 Z M86,178 L94,440 L128,440 L138,166 Z" fill="#46536b"/>
         <ellipse cx="58" cy="446" rx="24" ry="10" fill="#2a2a2a"/><ellipse cx="114" cy="446" rx="24" ry="10" fill="#2a2a2a"/>
         <path d="M22,-1 L151,-1 L142,172 L30,172 Z" fill="#1c1c1c"/>
@@ -96,7 +97,7 @@
         <span class="tape"></span>
         <span class="piece-photo">{{ with $p.Params.cover }}<img src="{{ partial "imgurl.html" (dict "src" . "width" 700) }}" alt="{{ $p.Title }}" loading="lazy" draggable="false"{{ with $p.Params.coverPos }} style="object-position:{{ . }}"{{ end }}>{{ end }}</span>
         <span class="piece-title">{{ $p.Title }}</span>
-        <span class="hand piece-sub">{{ replace (htmlEscape $p.Params.subtitle) " · 🏆" "<br>🏆" | safeHTML }}</span>
+        <span class="hand piece-sub">{{ replace (htmlEscape ($p.Params.deskSubtitle | default $p.Params.subtitle)) " · 🏆" "<br>🏆" | safeHTML }}</span>
       </a>
     {{ end }}
   </main>

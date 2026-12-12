@@ -5,6 +5,7 @@ startDate = "2020-09-01"
 endDate = "2021-12-07"
 icon = "fa-solid fa-palette"
 description = "A tangible color-learning product for children, combining a color sensor, a picture book and a mobile app."
+role = "Project lead; programming and electronics."
 repo = "https://github.com/mh1006/Cailar-and-Carla"
 repoLabel = "GitHub"
 stack = ["ESP32", "Color sensor", "Flutter"]

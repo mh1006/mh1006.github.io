@@ -1,6 +1,7 @@
 +++
 title = 'The Entity'
 subtitle = "Experience Design · later shown at GOGBOT 2026 by my teammates"
+deskSubtitle = "Experience Design"
 icon = "fa-solid fa-eye"
 description = "An immersive installation that explores the unsettling feeling of being watched."
 startDate = "2026-04-28"
@@ -8,7 +9,7 @@ endDate = "2026-07-03"
 demo = "https://youtu.be/wKeVxUPg5MQ?si=K9D_53hT5MCRolTn"
 demoLabel = "Process Video"
 stack = ["Physical prototyping", "Spatial design"]
-deskOrder = 2
+deskOrder = 4
 cover = "/image/Entity/entity.jpg"
 
 [[versions]]

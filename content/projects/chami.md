@@ -3,13 +3,14 @@ title = 'Chami'
 subtitle = "Human-Robot Communication"
 icon = "fa-solid fa-robot"
 description = "An interactive chameleon robot that helps children feel more at ease in hospital waiting rooms."
+role = "Textile exterior and tangible interface; co-developed the hardware-software integration."
 startDate = "2026-04-20"
 endDate = "2026-07-03"
 repo = "https://github.com/mh1006/Chami-HRC_group5"
 repoLabel = "GitHub"
 stack = ["Arduino", "Tangible UI"]
 featured = true
-deskOrder = 3
+deskOrder = 2
 cover = "/image/Chami/Chami.jpg"
 +++
 

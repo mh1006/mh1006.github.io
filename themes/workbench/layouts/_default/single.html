@@ -5,7 +5,12 @@
   {{ with site.Params.photo }}<span class="polaroid" style="--r:3deg"><img src="{{ partial "imgurl.html" (dict "src" (printf "/%s" .) "width" 500) }}" alt="{{ site.Params.name }}"></span>{{ end }}
   <h1 class="label-tape">{{ .Title | upper }}</h1>
   {{ with .Params.subtitle }}<p class="hand big">{{ . }}</p>{{ end }}
-  {{ if eq .Section "" }}{{ with site.Params.intro }}<p class="lede">{{ . }}</p>{{ end }}{{ end }}
+  {{ if eq .Section "" }}
+    {{ with site.Params.greeting }}<p class="hand greeting">{{ . }}</p>{{ end }}
+    {{ with site.Params.location }}<p class="about-role">📍 {{ . }}</p>{{ end }}
+    {{ with site.Params.intro }}<p class="lede">{{ . }}</p>{{ end }}
+    {{ with site.Params.introNote }}<p class="lede"><strong>{{ . }}</strong></p>{{ end }}
+  {{ end }}
   {{ if eq .Section "" }}
     {{/* about page: put the school/company and the dates on their own lines */}}
     {{ $c := replaceRE `</strong>\s*—\s*` "</strong><br>" .Content }}
@@ -15,5 +20,5 @@
     {{ .Content }}
   {{ end }}
 </article>
-{{ if eq .Section "" }}{{ partial "links.html" (dict "class" "below-sheet") }}{{ end }}
+{{ if eq .Section "" }}{{ partial "links.html" (dict "class" "below-sheet" "skip" "/about/") }}{{ end }}
 {{ end }}

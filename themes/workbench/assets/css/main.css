@@ -481,3 +481,40 @@ img { max-width: 100%; }
 @media (max-width: 900px) { .wall .sticky-note { display: none; } }
 .note-big { font-size: 1.4rem; }
 @media (min-width: 901px) { .wall .sticky-note { width: 270px; } }
+@media (max-width: 900px) {
+  .scene { margin-left: 0; }
+  .me { left: auto; }
+  .name-tape h1 { font-size: 1.05rem; letter-spacing: .1em; }
+}
+/* v23: about role line, project role line */
+.about-role{font-family:'Space Mono',monospace;font-size:.85rem;letter-spacing:.04em;color:#6b5a45;margin:.2rem 0 1rem}
+.my-role{font-size:.95rem;margin:.4rem 0 0}
+.sheet.simple > .hand.big{font-size:1.35rem;margin:.4rem 0 0}
+.sheet.simple p.hand.greeting{font-size:2rem;font-weight:700;margin:.6rem 0 .1rem;line-height:1.1}
+/* v24: link index tabs sticking out of the folder top */
+.index-tabs{position:absolute;top:-34px;right:36px;display:flex;gap:.5rem;align-items:flex-end}
+.index-tab{font-family:'Caveat',cursive;font-weight:700;font-size:1.3rem;line-height:1;color:#2b2622;text-decoration:none;
+  padding:.45rem 1.1rem .55rem;border-radius:9px 9px 0 0;box-shadow:0 -2px 4px rgba(60,40,20,.12) inset;
+  transition:transform .15s ease;transform-origin:bottom center}
+.index-tab:nth-child(1){background:#a8bf98}   /* sage */
+.index-tab:nth-child(2){background:#e3a98c}   /* dusty terracotta */
+.index-tab:nth-child(3){background:#9db7cc}   /* dusty blue */
+.index-tab:hover,.index-tab:focus-visible{transform:translateY(-4px)}
+@media (max-width:600px){
+  .index-tabs{right:14px;top:-30px;gap:.35rem}
+  .index-tab{font-size:1.05rem;padding:.4rem .7rem .5rem}
+  .folder-tab{left:14px;font-size:1.1rem;padding:.1rem .9rem 0}
+}
+/* v25: same-phase versions side by side; tabs right next to "project file" */
+.version-step{position:relative;display:flex;gap:.9rem;align-items:center;z-index:1}
+.version:last-child{outline:none}
+.version-step:last-child .version{outline:3px solid var(--accent);outline-offset:4px}
+.folder-top{position:absolute;top:-30px;left:32px;right:32px;display:flex;align-items:flex-end;gap:.5rem;height:30px}
+.folder-top .folder-tab{position:static;top:auto;left:auto}
+.folder-top .index-tabs{position:static;top:auto;right:auto;margin-left:.2rem}
+.folder-top .index-tab{padding:.3rem 1rem .4rem}
+@media (max-width:600px){
+  .folder-top{left:14px;right:14px}
+  .folder-top .index-tab{padding:.3rem .6rem .35rem}
+}
+.version-step:has(.version + .version){gap:.7rem;padding:16px 14px 12px;background:rgba(196,160,112,.28);border:2px dashed rgba(120,90,55,.35);border-radius:8px}

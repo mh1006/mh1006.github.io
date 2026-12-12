@@ -3,17 +3,22 @@
 <a class="back hand" href="{{ "/" | relURL }}">← back to the desk</a>
 
 <header class="folder">
+  <div class="folder-top">
   <div class="folder-tab hand">project file</div>
+  {{ if or .Params.repo .Params.demo }}
+  <nav class="index-tabs" aria-label="Project links">
+    {{ with .Params.repo }}<a class="index-tab" href="{{ . }}" target="_blank" rel="noopener">{{ $.Params.repoLabel | default "Repo" }} ↗</a>{{ end }}
+    {{ with .Params.demo }}<a class="index-tab" href="{{ . }}" target="_blank" rel="noopener">{{ $.Params.demoLabel | default "Demo" }} ↗</a>{{ end }}
+  </nav>
+  {{ end }}
+  </div>
   <h1 class="label-tape">{{ .Title | upper }}</h1>
   {{ with .Params.subtitle }}<p class="hand big">{{ replace (htmlEscape .) " · 🏆" "<br>🏆" | safeHTML }}</p>{{ end }}
   {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+  {{ with .Params.role }}<p class="my-role"><b>My role:</b> {{ . }}</p>{{ end }}
   <div class="folder-meta">
     {{ with .Params.startDate }}<span class="stamp">{{ dateFormat "Jan 2006" . }}{{ with $.Params.endDate }} – {{ dateFormat "Jan 2006" . }}{{ end }}</span>{{ end }}
     {{ range .Params.stack }}<span class="sticker">{{ . }}</span>{{ end }}
-  </div>
-  <div class="folder-links">
-    {{ with .Params.repo }}<a class="tag-link" href="{{ . }}" target="_blank" rel="noopener">{{ $.Params.repoLabel | default "Code" }} ↗</a>{{ end }}
-    {{ with .Params.demo }}<a class="tag-link" href="{{ . }}" target="_blank" rel="noopener">{{ $.Params.demoLabel | default "Video" }} ↗</a>{{ end }}
   </div>
 </header>
 
@@ -22,14 +27,20 @@
   <h2 class="hand section-hand">from sketch to final design <span class="hint">(click a photo to look closer)</span></h2>
   <div class="versions-strip"><div class="versions-track">
     <div class="rail" aria-hidden="true"></div>
+    {{/* versions that share the same "step" value sit side by side as one phase */}}
+    {{ $prev := "" }}{{ $n := 0 }}
     {{ range $i, $v := . }}
+      {{ $key := printf "%v" ($v.step | default (printf "i%d" $i)) }}
+      {{ if ne $key $prev }}{{ if gt $i 0 }}</div>{{ end }}{{ $n = add $n 1 }}<div class="version-step">{{ end }}
+      {{ $prev = $key }}
       {{ $r := partial "tilt.html" $v.image }}
       <figure class="version" style="--r:{{ $r }}deg">
         <span class="pin"></span>
         <img src="{{ partial "imgurl.html" (dict "src" $v.image "width" 900) }}" data-full="{{ partial "imgurl.html" (dict "src" $v.image "width" 2000) }}" alt="{{ $v.label }}" class="zoomable" draggable="false">
-        <figcaption class="hand"><b>v{{ add $i 1 }}</b> · {{ $v.label }}{{ with $v.note }}<small>{{ . }}</small>{{ end }}</figcaption>
+        <figcaption class="hand"><b>v{{ $n }}</b> · {{ $v.label }}{{ with $v.note }}<small>{{ . }}</small>{{ end }}</figcaption>
       </figure>
     {{ end }}
+    </div>
   </div></div>
   {{ if gt (len .) 3 }}<p class="hand scroll-hint">scroll sideways for the rest →</p>{{ end }}
 </section>

@@ -1,6 +1,6 @@
 baseURL = 'https://mh1006.github.io/'
 languageCode = 'en-us'
-title = 'Ming-Hua Hsieh'
+title = 'Ming-Hua (Minna) Hsieh'
 theme = 'workbench'
 
 [markup.goldmark.renderer]
@@ -19,12 +19,15 @@ theme = 'workbench'
     target = 'assets/icons'
 
 [params]
-  name = 'Ming-Hua Hsieh'
+  name = 'Ming-Hua (Minna) Hsieh'
   tagline = 'HCI designer who enjoys physical prototyping'
-  description = 'Ming-Hua Hsieh – HCI designer and maker. Tangible interaction, HRI and prototyping projects.'
+  description = 'Ming-Hua (Minna) Hsieh – HCI designer and developer. Portfolio of tangible interaction, HRI and prototyping projects.'
   favicon = 'icons/photoIcon.png'
   photo = 'icons/photo.jpg'
-  intro = "I am currently a first-year Master’s student in the EIT Digital Human-Computer Interaction and Design program at the University of Twente (Interaction Technology), and I will continue my second year at KTH Royal Institute of Technology in Interactive Media Technology."
+  greeting = "Hi, I'm Ming-Hua (Minna)."
+  location = "Stockholm, Sweden"
+  intro = "I design and build interactive systems, from user research to working prototypes, with a focus on tangible interaction and physical prototyping. I'm a second-year master's student in the EIT Digital Human-Computer Interaction and Design program at KTH Royal Institute of Technology, after a first year at the University of Twente."
+  introNote = "I'm currently looking for a master thesis opportunity for spring 2027."
 
   # Sticky note on the wall (desktop only; on phones the note is hidden because dragging is off there)
   noteText = "Drag me to a project → I'll show you around"
