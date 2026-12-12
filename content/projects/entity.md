@@ -1,6 +1,6 @@
 +++
 title = 'The Entity'
-subtitle = "Experience Design · Exhibited at GOGBOT 2026"
+subtitle = "Experience Design · later shown at GOGBOT 2026 by my teammates"
 icon = "fa-solid fa-eye"
 description = "An immersive installation that explores the unsettling feeling of being watched."
 startDate = "2026-04-28"
@@ -8,6 +8,18 @@ endDate = "2026-07-03"
 demo = "https://youtu.be/wKeVxUPg5MQ?si=K9D_53hT5MCRolTn"
 demoLabel = "Process Video"
 stack = ["Physical prototyping", "Spatial design"]
+deskOrder = 2
+cover = "/image/Entity/entity.jpg"
+
+[[versions]]
+image = "/image/Entity/sketch.jpg"
+label = "Ideation"
+[[versions]]
+image = "/image/Entity/prototype.jpg"
+label = "Prototype exhibition"
+[[versions]]
+image = "/image/Entity/final.jpg"
+label = "Final exhibition"
 +++
 
 
@@ -213,7 +225,7 @@ Light and sound cues guide users through the ritual, leading them from the entra
 ---
 
 ## Team & Acknowledgments
-After the course's final exhibition, the installation was shown at [SICKHOUSE (Enschede)](https://www.sickhouse.nl/) and [GOGBOT 2026](https://www.gogbot.nl/program/ut-ovidiu-lascu). Diana Bîrjoveanu, Ovidiu Lascu and Vlad Alexe later developed it further, and it was exhibited at [Dutch Design Week](https://ddw.nl/en/programme/archive/2026/the-entity).
+After the course's final exhibition, my teammates showed the installation at [SICKHOUSE (Enschede)](https://www.sickhouse.nl/) and [GOGBOT 2026](https://www.gogbot.nl/program/ut-ovidiu-lascu). I did not take part in these two exhibitions. Diana Bîrjoveanu, Ovidiu Lascu and Vlad Alexe later developed it further, and it was exhibited at [Dutch Design Week](https://ddw.nl/en/programme/archive/2026/the-entity).
 
 * **Team Members**: **Ming-Hua Hsieh**, Arturs Višņausks, Diana Bîrjoveanu, Julia Kersten, Ovidiu Lascu, Vlad Alexe
 * **Supervisor**: Robby van Delden

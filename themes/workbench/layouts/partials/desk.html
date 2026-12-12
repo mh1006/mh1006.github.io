@@ -1,0 +1,105 @@
+{{/* Home: a workshop. Wall (pegboard, me, link tags) on top, big bench with the finished pieces below. */}}
+{{ $slots := slice
+  (dict "x" 9 "y" 10 "w" 20 "r" -4)
+  (dict "x" 40 "y" 7 "w" 20 "r" 2)
+  (dict "x" 71 "y" 11 "w" 20 "r" 4)
+  (dict "x" 11 "y" 52 "w" 20 "r" 3)
+  (dict "x" 41 "y" 54 "w" 20 "r" -2)
+  (dict "x" 70 "y" 51 "w" 20 "r" -3)
+}}
+{{ $pages := where site.RegularPages "Section" "projects" }}
+{{ $pages = sort $pages "Params.deskOrder" }}
+
+<div class="studio">
+  <div class="me draggable" role="button" tabindex="0" aria-label="Say hi to Ming-Hua (click me, or drag me around)">
+    <div class="me-inner">
+      <div class="me-photo"><img src="{{ partial "imgurl.html" (dict "src" "/icons/photo-head.png" "width" 400) }}" alt="{{ site.Params.name }}" draggable="false"></div>
+      <svg class="me-body" viewBox="0 0 170 460" aria-hidden="true">
+        <path d="M16,50 C8,110 10,150 20,190" fill="none" stroke="#f0c8a4" stroke-width="15" stroke-linecap="round"/>
+        <circle cx="21" cy="198" r="10" fill="#f0c8a4"/>
+        <g class="arm">
+          <path d="M156,50 C176,78 196,86 214,80" fill="none" stroke="#f0c8a4" stroke-width="15" stroke-linecap="round"/>
+          <circle cx="221" cy="78" r="11" fill="#f0c8a4"/>
+        </g>
+        <path d="M34,166 L44,440 L78,440 L86,178 Z M86,178 L94,440 L128,440 L138,166 Z" fill="#46536b"/>
+        <ellipse cx="58" cy="446" rx="24" ry="10" fill="#2a2a2a"/><ellipse cx="114" cy="446" rx="24" ry="10" fill="#2a2a2a"/>
+        <path d="M22,-1 L151,-1 L142,172 L30,172 Z" fill="#1c1c1c"/>
+        <path d="M22,-1 L3,46 L28,56 L42,18 Z M151,-1 L170,46 L144,56 L130,18 Z" fill="#1c1c1c"/>
+      </svg>
+      <span class="me-hi hand" aria-hidden="true">hi!</span>
+    </div>
+  </div>
+
+  <div class="scene">
+  {{/* ---------- the wall ---------- */}}
+  <section class="wall">
+    <div class="pegboard" aria-hidden="true"></div>
+
+    <div class="name-tape">
+      <h1 class="hand">{{ site.Params.name }}</h1>
+      <p class="hand">{{ site.Params.tagline }}</p>
+    </div>
+
+    <aside class="sticky-note draggable">
+      <p class="hand note-big">{{ replace (htmlEscape site.Params.noteText) "→ " "→<br>" | safeHTML }}</p>
+    </aside>
+
+    <svg class="tools" viewBox="0 0 300 200" aria-hidden="true">
+      <!-- pegs -->
+      <circle cx="45" cy="12" r="5" fill="#8a6a43"/><circle cx="150" cy="12" r="5" fill="#8a6a43"/><circle cx="250" cy="12" r="5" fill="#8a6a43"/>
+      <!-- screwdriver (hanging tip down) -->
+      <rect x="34" y="16" width="22" height="62" rx="9" fill="#e2553b"/>
+      <path d="M38,30 v36 M45,30 v36 M52,30 v36" stroke="#b8402a" stroke-width="2"/>
+      <rect x="40" y="78" width="10" height="8" fill="#3a3a3a"/>
+      <rect x="42" y="86" width="6" height="84" fill="#c4c9ce"/>
+      <path d="M41,170 L49,170 L47.5,186 L42.5,186 Z" fill="#9aa0a6"/>
+      <!-- flat-nose pliers (hanging jaws down) -->
+      <path d="M150,14 L150,22" stroke="#8a6a43" stroke-width="3"/>
+      <path d="M140,22 C132,50 130,80 142,104 L148,104 C140,80 142,50 150,26 Z" fill="#3f7fb8"/>
+      <path d="M160,22 C168,50 170,80 158,104 L152,104 C160,80 158,50 150,26 Z" fill="#3f7fb8"/>
+      <circle cx="150" cy="112" r="7" fill="#8f969c"/>
+      <path d="M142,112 L144,176 L150,176 L150,118 Z M158,112 L156,176 L150,176 L150,118 Z" fill="#b9bec4" stroke="#7c8288" stroke-width="1"/>
+      <path d="M144,176 L156,176" stroke="#7c8288" stroke-width="1.5"/>
+      <!-- tape measure -->
+      <path d="M250,16 L250,30" stroke="#8a6a43" stroke-width="3"/>
+      <rect x="216" y="30" width="68" height="64" rx="16" fill="#f6c445" stroke="#c99a1a" stroke-width="2"/>
+      <circle cx="250" cy="62" r="17" fill="#3a3a3a"/><circle cx="250" cy="62" r="6" fill="#c4c9ce"/>
+      <rect x="276" y="44" width="12" height="18" rx="3" fill="#3a3a3a"/>
+      <path d="M218,86 L218,140 L232,140 L232,86" fill="#fde58a" stroke="#c99a1a" stroke-width="1.5"/>
+      <path d="M218,98 h6 M218,110 h9 M218,122 h6 M218,134 h9" stroke="#3a2c14" stroke-width="1.5"/>
+      <path d="M214,140 L236,140 L236,146 L214,146 Z" fill="#9aa0a6"/>
+    </svg>
+
+    <nav class="tags" aria-label="Links">
+      {{ range $i, $l := site.Params.links }}
+        <a class="tag" style="--r:{{ index (slice -6 4 -3 7 -5 3) (mod $i 6) }}deg" href="{{ $l.url }}"{{ if hasPrefix $l.url "http" }} target="_blank" rel="noopener"{{ end }}>
+          <span class="tag-string" aria-hidden="true"></span>
+          <span class="tag-card">{{ $l.label }}</span>
+        </a>
+      {{ end }}
+    </nav>
+  </section>
+
+  {{/* ---------- the bench ---------- */}}
+  <main class="bench" id="desk">
+    <div class="bench-top" aria-hidden="true"></div>
+    <div class="bench-front" aria-hidden="true"></div>
+    <div class="mat" aria-hidden="true"></div>
+
+    <div class="pencil draggable" aria-hidden="true"></div>
+
+    {{ range $i, $p := $pages }}
+      {{ $s := index $slots (mod $i (len $slots)) }}
+      {{ with $p.Params.desk }}{{ $s = merge $s . }}{{ end }}
+      <a class="piece draggable" href="{{ $p.RelPermalink }}"
+         style="--x:{{ $s.x }}%;--y:{{ $s.y }}%;--w:{{ $s.w }}%;--r:{{ $s.r }}deg">
+        <span class="tape"></span>
+        <span class="piece-photo">{{ with $p.Params.cover }}<img src="{{ partial "imgurl.html" (dict "src" . "width" 700) }}" alt="{{ $p.Title }}" loading="lazy" draggable="false"{{ with $p.Params.coverPos }} style="object-position:{{ . }}"{{ end }}>{{ end }}</span>
+        <span class="piece-title">{{ $p.Title }}</span>
+        <span class="hand piece-sub">{{ replace (htmlEscape $p.Params.subtitle) " · 🏆" "<br>🏆" | safeHTML }}</span>
+      </a>
+    {{ end }}
+  </main>
+  </div>
+  <p class="studio-foot">© {{ now.Year }} {{ site.Params.name }}</p>
+</div>

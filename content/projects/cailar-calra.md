@@ -10,6 +10,24 @@ repoLabel = "GitHub"
 stack = ["ESP32", "Color sensor", "Flutter"]
 tags = ["design", "portfolio"]
 featured = true
+deskOrder = 1
+cover = "/image/CarlaCaila/crochet.jpg"
+
+[[versions]]
+image = "/image/CarlaCaila/sketch1.png"
+label = "Concept"
+[[versions]]
+image = "/image/CarlaCaila/sketch2.png"
+label = "Shape Evolution"
+[[versions]]
+image = "/image/CarlaCaila/sketch3.png"
+label = "Circuit Evolution"
+[[versions]]
+image = "/image/CarlaCaila/sketch4.png"
+label = "Detail Enhancement"
+[[versions]]
+image = "/image/CarlaCaila/product.png"
+label = "Final Design"
 +++
 
 <p class="eyebrow text-accent">Make every corner a space for exploring colors!</p>

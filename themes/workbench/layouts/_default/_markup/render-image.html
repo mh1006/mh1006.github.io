@@ -1,0 +1,4 @@
+{{- $full := partial "imgurl.html" (dict "src" .Destination "width" 2000) -}}
+{{- $small := partial "imgurl.html" (dict "src" .Destination "width" 1400) -}}
+{{- $r := partial "tilt.html" .Destination -}}
+<span class="pinned" style="--r:{{ $r }}deg"><span class="pin"></span><img src="{{ $small }}" data-full="{{ $full }}" alt="{{ .Text }}" loading="lazy" class="zoomable">{{ with .Title }}<span class="pinned-cap">{{ . }}</span>{{ end }}</span>

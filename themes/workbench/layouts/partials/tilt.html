@@ -1,0 +1,3 @@
+{{/* Deterministic small rotation (-3..3 deg) from a string (works on old and new Hugo) */}}
+{{- $h := int (printf "0x%s" (substr (md5 (string .)) 0 4)) -}}
+{{- return (sub (mod $h 7) 3) -}}

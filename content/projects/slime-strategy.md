@@ -9,6 +9,8 @@ repo = "https://github.com/mh1006/Slime-Strategy"
 repoLabel = "GitHub"
 demo = "https://www.youtube.com/watch?si=kldGSsNg9DvH3vXI&v=2sHQX9ODHoI&feature=youtu.be"
 stack = ["Unity", "C#"]
+deskOrder = 6
+cover = "/image/SlimeStrategy/startMenu.png"
 +++
 
 <p class="eyebrow text-accent">Seize Strategy Moments in Your Hectic Life!</p>

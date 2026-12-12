@@ -10,6 +10,8 @@ repoLabel = "GitHub"
 tags = ["product", "portfolio"]
 demo = "https://www.youtube.com/watch?v=FNhloKeGAKA"
 stack = ["Arduino", "Sensors", "User research"]
+deskOrder = 5
+cover = "/image/Ocean/finalProduct.png"
 +++
 
 <p class="eyebrow text-accent">Experience Focused Learning Like Never Before!</p>

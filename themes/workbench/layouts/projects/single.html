@@ -1,0 +1,67 @@
+{{ define "bodyclass" }}project{{ end }}
+{{ define "main" }}
+<a class="back hand" href="{{ "/" | relURL }}">← back to the desk</a>
+
+<header class="folder">
+  <div class="folder-tab hand">project file</div>
+  <h1 class="label-tape">{{ .Title | upper }}</h1>
+  {{ with .Params.subtitle }}<p class="hand big">{{ replace (htmlEscape .) " · 🏆" "<br>🏆" | safeHTML }}</p>{{ end }}
+  {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+  <div class="folder-meta">
+    {{ with .Params.startDate }}<span class="stamp">{{ dateFormat "Jan 2006" . }}{{ with $.Params.endDate }} – {{ dateFormat "Jan 2006" . }}{{ end }}</span>{{ end }}
+    {{ range .Params.stack }}<span class="sticker">{{ . }}</span>{{ end }}
+  </div>
+  <div class="folder-links">
+    {{ with .Params.repo }}<a class="tag-link" href="{{ . }}" target="_blank" rel="noopener">{{ $.Params.repoLabel | default "Code" }} ↗</a>{{ end }}
+    {{ with .Params.demo }}<a class="tag-link" href="{{ . }}" target="_blank" rel="noopener">{{ $.Params.demoLabel | default "Video" }} ↗</a>{{ end }}
+  </div>
+</header>
+
+{{ with .Params.versions }}
+<section class="versions">
+  <h2 class="hand section-hand">from sketch to final design <span class="hint">(click a photo to look closer)</span></h2>
+  <div class="versions-strip"><div class="versions-track">
+    <div class="rail" aria-hidden="true"></div>
+    {{ range $i, $v := . }}
+      {{ $r := partial "tilt.html" $v.image }}
+      <figure class="version" style="--r:{{ $r }}deg">
+        <span class="pin"></span>
+        <img src="{{ partial "imgurl.html" (dict "src" $v.image "width" 900) }}" data-full="{{ partial "imgurl.html" (dict "src" $v.image "width" 2000) }}" alt="{{ $v.label }}" class="zoomable" draggable="false">
+        <figcaption class="hand"><b>v{{ add $i 1 }}</b> · {{ $v.label }}{{ with $v.note }}<small>{{ . }}</small>{{ end }}</figcaption>
+      </figure>
+    {{ end }}
+  </div></div>
+  {{ if gt (len .) 3 }}<p class="hand scroll-hint">scroll sideways for the rest →</p>{{ end }}
+</section>
+{{ end }}
+
+<article class="sheet notes" id="notes">
+  {{ .Content }}
+</article>
+
+<section class="contrib" id="contrib" hidden>
+  <div class="contrib-stage">
+    <div class="contrib-reveal">
+      <div class="contrib-card">
+        <p class="hand contrib-title">Contribution</p>
+        <div class="contrib-cols">
+          <div class="contrib-col"><h3 class="hand">Contribution</h3><div class="contrib-me"></div></div>
+          <div class="contrib-col"><h3 class="hand">Team &amp; Acknowledgments</h3><div class="contrib-team"></div></div>
+        </div>
+      </div>
+      <svg class="hand-svg left" viewBox="0 0 160 220" aria-hidden="true"><use href="#hand"/></svg>
+      <svg class="hand-svg right" viewBox="0 0 160 220" aria-hidden="true"><use href="#hand"/></svg>
+    </div>
+  </div>
+  <svg width="0" height="0" style="position:absolute"><defs>
+    <g id="hand" stroke="#3b2a1e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#f2c9a5">
+      <path d="M38,220 L44,120 C40,96 44,78 58,74 L118,70 C134,70 142,84 138,104 L128,220 Z"/>
+      <path d="M50,96 C40,60 44,22 56,14 C66,8 74,16 74,30 L74,84"/>
+      <path d="M74,84 L76,22 C76,8 94,6 96,20 L96,84"/>
+      <path d="M96,84 L98,28 C98,14 116,14 116,28 L116,88"/>
+      <path d="M116,88 L118,44 C118,32 134,32 134,46 L134,100"/>
+      <path d="M44,130 C24,124 14,108 20,96 C26,86 38,92 46,104" fill="#eebd96"/>
+    </g>
+  </defs></svg>
+</section>
+{{ end }}

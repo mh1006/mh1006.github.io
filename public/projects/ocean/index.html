@@ -1,385 +1,66 @@
-<!DOCTYPE html>
-<html lang="en"
-  data-cb-collapse-enabled=""
-  data-cb-collapse-default=""
-  data-cb-collapse-lines=""
-  data-cb-collapse-auto-height=""
-  data-cb-collapse-collapsed-height="">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
-    <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-
-<title>Ocean | Ming-Hua Hsieh</title>
-
-<meta name="description" content="An interactive device that reduces anxiety from notification interruptions, helping users stay focused without missing what matters." />
-
-
-
-
-  <link rel="icon" type="image/x-icon" href="/icons/photoIcon.png" />
-
-
-
-
-  <link rel="apple-touch-icon" href="#ZgotmplZ" />
-
-
-
-
+<!doctype html>
+<html lang="en-us">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ocean · Ming-Hua Hsieh</title>
+  <meta name="description" content="An interactive device that reduces anxiety from notification interruptions, helping users stay focused without missing what matters.">
+  <link rel="icon" href="/icons/photoIcon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:wght@400;600&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
   
-    
+  <link rel="stylesheet" href="/css/main.min.260a7854630ccf67123d355c1b8da269a68761a5bb0d1408ac6dec57699e39bf.css">
+</head>
+<body id="top" class="project">
   
-    
-  
-    
-  
-    
-      <link rel="manifest" href="http://localhost:1313/manifest.webmanifest" />
-    
-  
+<a class="back hand" href="/">← back to the desk</a>
 
-
-<link rel="stylesheet" href="/css/main.css"> 
-
-
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-  >
-
-
-
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/devicon.min.css"
-  >
-
-
-
-<link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css"
-/>
-
-
-<link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/justified-gallery@3.8.2/dist/css/justifiedGallery.min.css"
-/>
-
-<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
-<script>
-  mermaid.initialize({ theme: "dark" });
-</script>
-
-<script>
-  (function () {
-    try {
-      var stored = localStorage.getItem("theme");
-      var systemDark =
-        window.matchMedia &&
-        window.matchMedia("(prefers-color-scheme: dark)").matches;
-      var defaultTheme =
-        'dark';
-
-      var theme =
-        stored ||
-        (defaultTheme === "dark"
-          ? "dark"
-          : defaultTheme === "light"
-          ? "light"
-          : systemDark
-          ? "dark"
-          : "light");
-
-      document.documentElement.setAttribute("data-theme", theme);
-    } catch (e) {
-      document.documentElement.setAttribute("data-theme", "light");
-    }
-  })();
-</script>
-
-
-
-
-  </head>
-  <body class="min-h-screen bg-bg text-text antialiased">
-    <div class="flex min-h-screen flex-col">
-      <header class="pt-6">
-  <div class="mx-auto max-w-7xl px-4 sm:px-6">
-    
-    <div class="nav-shell">
-      <div class="nav-inner">
-        
-        <a href="/" class="flex items-center gap-2">
-          
-            <div class="flex h-8 w-8 items-center justify-center overflow-hidden rounded-full bg-surface">
-              <img
-                src="/icons/photo.jpg"
-                alt="Ming-Hua Hsieh"
-                class="h-full w-full object-cover"
-              >
-            </div>
-          
-          <span class="text-xs font-semibold tracking-wide">
-            Ming-Hua Hsieh
-          </span>
-        </a>
-
-        <div class="flex items-center gap-2">
-          
-          <nav class="hidden items-center gap-5 md:flex">
-              <a
-                href="/"
-                class="nav-link link-underline flex items-center gap-1 "
-              >
-                
-                  <i class="fa-solid fa-house text-[0.75rem]"></i>
-                
-                <span>Home</span>
-              </a>
-              <a
-                href="/about/"
-                class="nav-link link-underline flex items-center gap-1 "
-              >
-                
-                  <i class="fa-regular fa-user text-[0.75rem]"></i>
-                
-                <span>About</span>
-              </a>
-              <a
-                href="/projects/"
-                class="nav-link link-underline flex items-center gap-1 "
-              >
-                
-                  <i class="fa-regular fa-folder-open text-[0.75rem]"></i>
-                
-                <span>Projects</span>
-              </a>
-          </nav>
-
-          
-          <button
-  type="button"
-  class="theme-toggle"
-  aria-label="Toggle dark mode"
-  data-theme-toggle
->
-  <span data-theme-icon-light style="display: none">
-    
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      class="h-4 w-4"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1.5"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-    >
-      <circle cx="12" cy="12" r="4" />
-      <path
-        d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364-6.364-1.414 1.414M8.05 15.95l-1.414 1.414m0-11.314L8.05 8.05m9.9 9.9-1.414-1.414"
-      />
-    </svg>
-  </span>
-
-  <span data-theme-icon-dark>
-    
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      class="h-4 w-4"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1.5"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-    >
-      <path d="M21 12.79A9 9 0 0 1 12.21 3 7 7 0 1 0 21 12.79z" />
-    </svg>
-  </span>
-</button>
-
-
-          
-          <button
-            type="button"
-            class="ml-1 inline-flex items-center justify-center rounded-full border border-border bg-bg p-2 text-muted shadow-sm hover:text-accent md:hidden"
-            aria-label="Toggle navigation"
-            data-mobile-nav-toggle
-          >
-            <span class="sr-only">Open navigation</span>
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"
-                 stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="4" y1="6" x2="20" y2="6" />
-              <line x1="4" y1="12" x2="20" y2="12" />
-              <line x1="4" y1="18" x2="20" y2="18" />
-            </svg>
-          </button>
-        </div>
-      </div>
-    </div>
+<header class="folder">
+  <div class="folder-tab hand">project file</div>
+  <h1 class="label-tape">OCEAN</h1>
+  <p class="hand big">OpenHCI&#39;23<br>🏆 Best Research Award</p>
+  <p class="lede">An interactive device that reduces anxiety from notification interruptions, helping users stay focused without missing what matters.</p>
+  <div class="folder-meta">
+    <span class="stamp">Jul 2023 – Aug 2023</span>
+    <span class="sticker">Arduino</span><span class="sticker">Sensors</span><span class="sticker">User research</span>
   </div>
-
-  
-  <div class="mx-auto mt-2 max-w-7xl px-4 sm:px-6 md:hidden">
-    <nav
-      class="hidden rounded-2xl border border-border bg-surface px-4 py-3 text-sm text-muted shadow-md"
-      data-mobile-nav
-    >
-      
-        <a href="/" class="flex items-center gap-2 py-1.5">
-          
-            <i class="fa-solid fa-house text-[0.8rem]"></i>
-          
-          <span>Home</span>
-        </a>
-      
-        <a href="/about/" class="flex items-center gap-2 py-1.5">
-          
-            <i class="fa-regular fa-user text-[0.8rem]"></i>
-          
-          <span>About</span>
-        </a>
-      
-        <a href="/projects/" class="flex items-center gap-2 py-1.5">
-          
-            <i class="fa-regular fa-folder-open text-[0.8rem]"></i>
-          
-          <span>Projects</span>
-        </a>
-      
-    </nav>
+  <div class="folder-links">
+    <a class="tag-link" href="https://github.com/mh1006/Ocean" target="_blank" rel="noopener">GitHub ↗</a>
+    <a class="tag-link" href="https://www.youtube.com/watch?v=FNhloKeGAKA" target="_blank" rel="noopener">Video ↗</a>
   </div>
 </header>
 
 
-      <main class="flex-1">
-        
-  <section class="layout-page section-stack">
-    <div class="article-layout">
-      <article class="article-main space-y-4">
-        <header class="space-y-2">
-          <h1 class="heading-page text-2xl sm:text-3xl">Ocean</h1>
 
-          <div class="text-[0.75rem] text-muted">
-            
-            
-              <span> • 4 min read</span>
-            
-
-          
-            
-            
-            
-              <span>
-                Jul 2023 – Aug 2023
-              </span>
-            
-
-          </div>
-
-          
-            <p class="max-w-xl text-sm text-muted">
-              An interactive device that reduces anxiety from notification interruptions, helping users stay focused without missing what matters.
-            </p>
-          
-        </header>
-
-        <div class="card card-pad">
-          <div class="markdown-body">
-            <p class="eyebrow text-accent">Experience Focused Learning Like Never Before!</p>
-<h2 id="product-overviews">
-  <a href="#product-overviews" class="md-heading-anchor">
-    Product Overviews
-  </a>
-</h2>
+<article class="sheet notes" id="notes">
+  <p class="eyebrow text-accent">Experience Focused Learning Like Never Before!</p>
+<h2 id="product-overviews">Product Overviews</h2>
 <p>In modern society, phone notifications frequently disrupt our concentration and can even affect our emotional well-being. This constant stream of alerts not only diverts our attention but also results in decreased productivity. Conversely, missing important messages often leads to feelings of anxiety. Therefore, it is essential to find an effective way to achieve balance.</p>
 <p><strong>Ocean</strong> is an interactive device that helps users reduce anxiety caused by notification interruptions, enabling a more focused and mindful experience while they can receive important messages.</p>
-<h2 id="user-research">
-  <a href="#user-research" class="md-heading-anchor">
-    User Research
-  </a>
-</h2>
+<h2 id="user-research">User Research</h2>
 <p>We developed a survey focusing on FOMO and smartphone addiction, then selected the most relevant respondents for in-depth qualitative interviews.</p>
-<h3 id="survey-participation">
-  <a href="#survey-participation" class="md-heading-anchor">
-    Survey Participation
-  </a>
-</h3>
+<h3 id="survey-participation">Survey Participation</h3>
 <p>48 surveys was filtered and the 6 most relevant was selected.
-<figure class="md-image">
-  <a href="/image/Ocean/surveyParticipation.png" class="glightbox">
-    <img
-      src="/image/Ocean/surveyParticipation.png"
-      alt="Product"
-      loading="lazy"
-    />
-  </a>
-  
-</figure>
+<span class="pinned" style="--r:1deg"><span class="pin"></span><img src="/image/Ocean/surveyParticipation_hu_99f8916653629b4f.png" data-full="/image/Ocean/surveyParticipation_hu_99f8916653629b4f.png" alt="Product" loading="lazy" class="zoomable"></span>
 </p>
-<h3 id="persona">
-  <a href="#persona" class="md-heading-anchor">
-    Persona
-  </a>
-</h3>
+<h3 id="persona">Persona</h3>
 <p>The following Personas was created based on the interview results.
-<figure class="md-image">
-  <a href="/image/Ocean/persona.png" class="glightbox">
-    <img
-      src="/image/Ocean/persona.png"
-      alt="Product"
-      loading="lazy"
-    />
-  </a>
-  
-</figure>
+<span class="pinned" style="--r:-1deg"><span class="pin"></span><img src="/image/Ocean/persona_hu_e1f88174e14d8501.png" data-full="/image/Ocean/persona_hu_e1f88174e14d8501.png" alt="Product" loading="lazy" class="zoomable"></span>
 </p>
-<h3 id="journey-map">
-  <a href="#journey-map" class="md-heading-anchor">
-    Journey Map
-  </a>
-</h3>
+<h3 id="journey-map">Journey Map</h3>
 <p>The user&rsquo;s emotional journey and pain points while trying to focus.
-<figure class="md-image">
-  <a href="/image/Ocean/journeyMap.png" class="glightbox">
-    <img
-      src="/image/Ocean/journeyMap.png"
-      alt="Product"
-      loading="lazy"
-    />
-  </a>
-  
-</figure>
+<span class="pinned" style="--r:0deg"><span class="pin"></span><img src="/image/Ocean/journeyMap_hu_e4c785c6c79a51a8.png" data-full="/image/Ocean/journeyMap_hu_e4c785c6c79a51a8.png" alt="Product" loading="lazy" class="zoomable"></span>
 </p>
-<h3 id="point-of-view">
-  <a href="#point-of-view" class="md-heading-anchor">
-    Point Of View
-  </a>
-</h3>
+<h3 id="point-of-view">Point Of View</h3>
 <ul>
 <li>User: College students currently in their studies.</li>
 <li>Insight: They feel insecure when they miss important messages.</li>
 <li>Implication: Timely receipt of important messages is essential for their sense of security.</li>
 </ul>
 <hr>
-<h2 id="concept-development">
-  <a href="#concept-development" class="md-heading-anchor">
-    Concept Development
-  </a>
-</h2>
-<p><figure class="md-image">
-  <a href="/image/Ocean/conceptDevelopment.png" class="glightbox">
-    <img
-      src="/image/Ocean/conceptDevelopment.png"
-      alt="Product"
-      loading="lazy"
-    />
-  </a>
-  
-</figure>
+<h2 id="concept-development">Concept Development</h2>
+<p><span class="pinned" style="--r:3deg"><span class="pin"></span><img src="/image/Ocean/conceptDevelopment_hu_ecc305110ab85152.png" data-full="/image/Ocean/conceptDevelopment_hu_b025fa8893ec3057.png" alt="Product" loading="lazy" class="zoomable"></span>
 </p>
 <div style="display: grid; grid-template-columns: 3fr 4fr; gap: 30px; align-items: start;">
   <div>
@@ -392,26 +73,14 @@
   </div>
 </div>
 <hr>
-<h2 id="design-goal">
-  <a href="#design-goal" class="md-heading-anchor">
-    Design Goal
-  </a>
-</h2>
+<h2 id="design-goal">Design Goal</h2>
 <p>Make notifications more manageable by categorizing them like mail, with messages received at different speeds.</p>
 <p>Important → Urgent mail </br>
 Unimportant →  Ordinary mail</p>
 <hr>
-<h2 id="sketch">
-  <a href="#sketch" class="md-heading-anchor">
-    Sketch
-  </a>
-</h2>
+<h2 id="sketch">Sketch</h2>
 <p>Despite the implementation of a solution mailbox, the issue of unwanted interruptions from unimportant messages persisted. After discussion and revision, in order to address the issue of excessive unnecessary messages, we linked cell phone messages to message in a bottle.</p>
-<h3 id="message-in-a-bottle">
-  <a href="#message-in-a-bottle" class="md-heading-anchor">
-    Message in a bottle
-  </a>
-</h3>
+<h3 id="message-in-a-bottle">Message in a bottle</h3>
 <p><strong>Important message →  Float on the sea surface.</strong> </br>
 <strong>Unimportant →  Sink to the bottom of the sea.</strong></p>
 <p>We also added a spinning cork to create a ritualistic element.</p>
@@ -428,25 +97,12 @@ We used two buttons to simulate message transmission from different contacts to 
 </li>
 <li>
 <p>Sketches of the user interface of Ocean’s app.
-<figure class="md-image">
-  <a href="/image/Ocean/UI.png" class="glightbox">
-    <img
-      src="/image/Ocean/UI.png"
-      alt="Product"
-      loading="lazy"
-    />
-  </a>
-  
-</figure>
+<span class="pinned" style="--r:-1deg"><span class="pin"></span><img src="/image/Ocean/UI_hu_69c8ee1c1579ee0f.png" data-full="/image/Ocean/UI_hu_8b62ceb4bbb35bf4.png" alt="Product" loading="lazy" class="zoomable"></span>
 </p>
 </li>
 </ol>
 <hr>
-<h2 id="final-design">
-  <a href="#final-design" class="md-heading-anchor">
-    Final Design
-  </a>
-</h2>
+<h2 id="final-design">Final Design</h2>
 <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 30px; align-items: start;">
   <div>
     <h3>1. Setting up contacts</h3>
@@ -457,16 +113,7 @@ We used two buttons to simulate message transmission from different contacts to 
     <p>Launching the Ocean App will automatically restrict other apps.</p>
   </div>
 </div>
-<p><figure class="md-image">
-  <a href="/image/Ocean/stepA.png" class="glightbox">
-    <img
-      src="/image/Ocean/stepA.png"
-      alt="Product"
-      loading="lazy"
-    />
-  </a>
-  
-</figure>
+<p><span class="pinned" style="--r:1deg"><span class="pin"></span><img src="/image/Ocean/stepA_hu_2e9b4791d07fd5d0.png" data-full="/image/Ocean/stepA_hu_2e9b4791d07fd5d0.png" alt="Product" loading="lazy" class="zoomable"></span>
 </p>
 <h3>3. Set up timer</h3>
     <p>Press the start button to begin the countdown.</p>
@@ -484,71 +131,23 @@ Messages will sink to the bottom of the sea and disappear.
 <img src="/image/Ocean/stepE.png" alt="Product" width="400">
 <h3>6. Create your own ocean</h3>
     <p>Visit the store to exchange for decorations and create an under water wonderland.</p>
-<p><figure class="md-image">
-  <a href="/image/Ocean/stepF.png" class="glightbox">
-    <img
-      src="/image/Ocean/stepF.png"
-      alt="Product"
-      loading="lazy"
-    />
-  </a>
-  
-</figure>
+<p><span class="pinned" style="--r:3deg"><span class="pin"></span><img src="/image/Ocean/stepF_hu_b51facc74e101c16.png" data-full="/image/Ocean/stepF_hu_b51facc74e101c16.png" alt="Product" loading="lazy" class="zoomable"></span>
 </p>
-<h3 id="how-to-use">
-  <a href="#how-to-use" class="md-heading-anchor">
-    How to use?
-  </a>
-</h3>
-<p><figure class="md-image">
-  <a href="/image/Ocean/how.png" class="glightbox">
-    <img
-      src="/image/Ocean/how.png"
-      alt="Product"
-      loading="lazy"
-    />
-  </a>
-  
-</figure>
+<h3 id="how-to-use">How to use?</h3>
+<p><span class="pinned" style="--r:2deg"><span class="pin"></span><img src="/image/Ocean/how_hu_60d4d35b7a3bec37.png" data-full="/image/Ocean/how_hu_3d7c7bf4419f414f.png" alt="Product" loading="lazy" class="zoomable"></span>
 </p>
-<h3 id="user-journey-map">
-  <a href="#user-journey-map" class="md-heading-anchor">
-    User Journey Map
-  </a>
-</h3>
+<h3 id="user-journey-map">User Journey Map</h3>
 <p>After using Ocean, emotional fluctuations have stabilized compared to before, enhanced mood and reduced feelings of depression.
-<figure class="md-image">
-  <a href="/image/Ocean/userJourney.png" class="glightbox">
-    <img
-      src="/image/Ocean/userJourney.png"
-      alt="Product"
-      loading="lazy"
-    />
-  </a>
-  
-</figure>
+<span class="pinned" style="--r:-1deg"><span class="pin"></span><img src="/image/Ocean/userJourney_hu_af47b87eac2d48e4.png" data-full="/image/Ocean/userJourney_hu_beed39dd8bb9f6fb.png" alt="Product" loading="lazy" class="zoomable"></span>
 </p>
-<h3 id="final-product-prototype">
-  <a href="#final-product-prototype" class="md-heading-anchor">
-    Final Product Prototype
-  </a>
-</h3>
+<h3 id="final-product-prototype">Final Product Prototype</h3>
 <p>In the exhibition, we showcased the product prototype in the following parts:</p>
 <ol>
 <li>Ocean Device </br>
 Adjust the reading duration in the app by turning the knob.</li>
 <li>User&rsquo;s Phone </br>
 Place the phone on the device to activate the app.
-<figure class="md-image">
-  <a href="/image/Ocean/finalProduct.png" class="glightbox">
-    <img
-      src="/image/Ocean/finalProduct.png"
-      alt="Product"
-      loading="lazy"
-    />
-  </a>
-  
-</figure>
+<span class="pinned" style="--r:0deg"><span class="pin"></span><img src="/image/Ocean/finalProduct_hu_4dc0f92dee1c9f54.png" data-full="/image/Ocean/finalProduct_hu_4dc0f92dee1c9f54.png" alt="Product" loading="lazy" class="zoomable"></span>
 </li>
 <li>Phone for Sending Messages from <strong>Important</strong> Contacts </br>
 Press the red button to send important messages to the phone.</li>
@@ -556,402 +155,57 @@ Press the red button to send important messages to the phone.</li>
 Press the blue button to send unimportant messages to the phone.</li>
 </ol>
 <hr>
-<h2 id="contribution">
-  <a href="#contribution" class="md-heading-anchor">
-    Contribution
-  </a>
-</h2>
-<h3 id="individual-responsibilities">
-  <a href="#individual-responsibilities" class="md-heading-anchor">
-    Individual Responsibilities
-  </a>
-</h3>
+<h2 id="contribution">Contribution</h2>
+<h3 id="individual-responsibilities">Individual Responsibilities</h3>
 <ul>
 <li><strong>Device Electronics Design</strong>: Selected components, planned circuitry.</li>
 <li><strong>Programming</strong>:  Established data transfer from sensors to the mobile app, simulate message transmission between contacts.</li>
 </ul>
-<h3 id="collaborative-responsibilities">
-  <a href="#collaborative-responsibilities" class="md-heading-anchor">
-    Collaborative Responsibilities
-  </a>
-</h3>
+<h3 id="collaborative-responsibilities">Collaborative Responsibilities</h3>
 <ul>
 <li>Concept Development: Brainstorming on the topic and the solutions.</li>
 <li>Preliminary Research (Literature Reviews)</li>
 <li>User Research (Qualitative Interview)</li>
 </ul>
 <hr>
-<h2 id="team--acknowledgments">
-  <a href="#team--acknowledgments" class="md-heading-anchor">
-    Team &amp; Acknowledgments
-  </a>
-</h2>
+<h2 id="team--acknowledgments">Team &amp; Acknowledgments</h2>
 <p>This project received the <strong>Best Research Award</strong> in <strong>OpenHCI’23 workshop</strong> Final Competition, hosted at <strong>National Taiwan University</strong>.</p>
 <ul>
 <li><strong>Team Members</strong>: </br> <strong>Ming-Hua Hsieh</strong>, Yen-Yu Tung, Tsai-Ying Lin, Yi-Hua Lai, Tin-Chen Lu,  and Ching-Chu Liu.</li>
 <li><strong>Location</strong>: Taipei, Taiwan.</li>
 </ul>
 
-          </div>
+</article>
+
+<section class="contrib" id="contrib" hidden>
+  <div class="contrib-stage">
+    <div class="contrib-reveal">
+      <div class="contrib-card">
+        <p class="hand contrib-title">Contribution</p>
+        <div class="contrib-cols">
+          <div class="contrib-col"><h3 class="hand">Contribution</h3><div class="contrib-me"></div></div>
+          <div class="contrib-col"><h3 class="hand">Team &amp; Acknowledgments</h3><div class="contrib-team"></div></div>
         </div>
-      </article>
-
-      
-        <aside class="article-toc">
-          <div class="toc-wrapper">
-            <div class="toc-header">
-              <h3 class="toc-title">
-                <i class="fas fa-list-ul"></i>
-                <span>Table of Contents</span>
-              </h3>
-              <button class="toc-toggle" aria-label="Toggle table of contents">
-                <i class="fas fa-chevron-down"></i>
-              </button>
-            </div>
-            <nav class="toc-nav">
-              <nav id="TableOfContents">
-  <ul>
-    <li><a href="#product-overviews">Product Overviews</a></li>
-    <li><a href="#user-research">User Research</a>
-      <ul>
-        <li><a href="#survey-participation">Survey Participation</a></li>
-        <li><a href="#persona">Persona</a></li>
-        <li><a href="#journey-map">Journey Map</a></li>
-        <li><a href="#point-of-view">Point Of View</a></li>
-      </ul>
-    </li>
-    <li><a href="#concept-development">Concept Development</a></li>
-    <li><a href="#design-goal">Design Goal</a></li>
-    <li><a href="#sketch">Sketch</a>
-      <ul>
-        <li><a href="#message-in-a-bottle">Message in a bottle</a></li>
-      </ul>
-    </li>
-    <li><a href="#final-design">Final Design</a>
-      <ul>
-        <li><a href="#how-to-use">How to use?</a></li>
-        <li><a href="#user-journey-map">User Journey Map</a></li>
-        <li><a href="#final-product-prototype">Final Product Prototype</a></li>
-      </ul>
-    </li>
-    <li><a href="#contribution">Contribution</a>
-      <ul>
-        <li><a href="#individual-responsibilities">Individual Responsibilities</a></li>
-        <li><a href="#collaborative-responsibilities">Collaborative Responsibilities</a></li>
-      </ul>
-    </li>
-    <li><a href="#team--acknowledgments">Team &amp; Acknowledgments</a></li>
-  </ul>
-</nav>
-            </nav>
-          </div>
-        </aside>
-
-        <script>
-        (function() {
-          'use strict';
-
-          const tocWrapper = document.querySelector('.toc-wrapper');
-          const tocToggle = document.querySelector('.toc-toggle');
-          const tocNav = document.querySelector('.toc-nav');
-          const tocLinks = document.querySelectorAll('.toc-nav a');
-
-          if (!tocWrapper || !tocNav) return;
-
-          
-          
-          
-          if (tocToggle) {
-            tocToggle.addEventListener('click', function() {
-              tocWrapper.classList.toggle('collapsed');
-            });
-          }
-
-          
-          
-          
-          tocLinks.forEach(link => {
-            link.addEventListener('click', function(e) {
-              e.preventDefault();
-              const targetId = this.getAttribute('href');
-              const targetElement = document.querySelector(targetId);
-
-              if (targetElement) {
-                const yOffset = -80; 
-                const y = targetElement.getBoundingClientRect().top + window.pageYOffset + yOffset;
-
-                window.scrollTo({
-                  top: y,
-                  behavior: 'smooth'
-                });
-
-                
-                history.pushState(null, null, targetId);
-              }
-            });
-          });
-
-          
-          
-          
-          const headings = document.querySelectorAll('.markdown-body h1[id], .markdown-body h2[id], .markdown-body h3[id], .markdown-body h4[id], .markdown-body h5[id], .markdown-body h6[id]');
-
-          let activeHeading = null;
-          const observer = new IntersectionObserver(
-            (entries) => {
-              
-              const intersectingHeadings = [];
-              entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                  intersectingHeadings.push({
-                    element: entry.target,
-                    top: entry.boundingClientRect.top
-                  });
-                }
-              });
-
-              
-              if (intersectingHeadings.length > 0) {
-                
-                intersectingHeadings.sort((a, b) => Math.abs(a.top) - Math.abs(b.top));
-
-                const closestHeading = intersectingHeadings[0].element;
-                const id = closestHeading.getAttribute('id');
-
-                if (id && id !== activeHeading) {
-                  activeHeading = id;
-                  const tocLink = document.querySelector(`.toc-nav a[href="#${id}"]`);
-
-                  if (tocLink) {
-                    
-                    tocLinks.forEach(link => link.classList.remove('active'));
-                    
-                    tocLink.classList.add('active');
-                  }
-                }
-              }
-            },
-            {
-              rootMargin: '-80px 0px -80%',
-              threshold: [0, 0.25, 0.5, 0.75, 1]
-            }
-          );
-
-          
-          headings.forEach((heading) => {
-            observer.observe(heading);
-          });
-
-          
-          if (tocLinks.length > 0) {
-            tocLinks[0].classList.add('active');
-            activeHeading = tocLinks[0].getAttribute('href').substring(1);
-          }
-        })();
-        </script>
-      
-    </div>
-  </section>
-
-      </main>
-
-      <footer class="pb-6 pt-10">
-  <div class="mx-auto max-w-7xl px-4 sm:px-6">
-    <div class="footer-shell">
-      <div class="footer-inner">
-        
-        <div class="space-y-1">
-          <p class="footer-small">
-            &copy; 2026 Ming-Hua Hsieh — All rights
-            reserved.
-          </p>
-
-          <p class="footer-small flex flex-wrap items-center gap-1">
-            <span>Built with</span>
-
-            <a
-              href="https://gohugo.io/"
-              class="footer-link footer-float link-underline"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span>Hugo</span>
-            </a>
-
-            <span>/</span>
-
-            <a
-              href=""
-              class="footer-link footer-float link-underline"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span>Minimal&nbsp;Black</span>
-            </a>
-          </p>
-        </div>
-
-        
-        
-        <div class="footer-links">
-          
-          <a
-            href="https://github.com/mh1006"
-            class="footer-link footer-float link-underline"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class="fa-brands fa-github text-[0.8rem]"></i>
-            <span>GitHub</span>
-          </a>
-          
-          <a
-            href="https://www.linkedin.com/in/ming-hua-hsieh-56b91521a/"
-            class="footer-link footer-float link-underline"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class="fa-brands fa-linkedin-in text-[0.8rem]"></i>
-            <span>LinkedIn</span>
-          </a>
-          
-          <a
-            href="mailto:minghuah1006@gmail.com"
-            class="footer-link footer-float link-underline"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class="fa-regular fa-envelope text-[0.8rem]"></i>
-            <span>Email</span>
-          </a>
-          
-        </div>
-        
       </div>
+      <svg class="hand-svg left" viewBox="0 0 160 220" aria-hidden="true"><use href="#hand"/></svg>
+      <svg class="hand-svg right" viewBox="0 0 160 220" aria-hidden="true"><use href="#hand"/></svg>
     </div>
   </div>
-</footer>
+  <svg width="0" height="0" style="position:absolute"><defs>
+    <g id="hand" stroke="#3b2a1e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#f2c9a5">
+      <path d="M38,220 L44,120 C40,96 44,78 58,74 L118,70 C134,70 142,84 138,104 L128,220 Z"/>
+      <path d="M50,96 C40,60 44,22 56,14 C66,8 74,16 74,30 L74,84"/>
+      <path d="M74,84 L76,22 C76,8 94,6 96,20 L96,84"/>
+      <path d="M96,84 L98,28 C98,14 116,14 116,28 L116,88"/>
+      <path d="M116,88 L118,44 C118,32 134,32 134,46 L134,100"/>
+      <path d="M44,130 C24,124 14,108 20,96 C26,86 38,92 46,104" fill="#eebd96"/>
+    </g>
+  </defs></svg>
+</section>
 
-    </div>
-    <div class="search-overlay" data-search-overlay>
-  <div class="search-overlay-backdrop" data-search-close></div>
-
-  <div class="search-panel">
-    <div class="search-panel-header">
-      <div class="search-input-wrap">
-        <i class="fa-solid fa-magnifying-glass text-[0.8rem] text-muted"></i>
-        <input
-          type="search"
-          class="search-input"
-          placeholder="Search posts..."
-          autocomplete="off"
-          data-search-input
-        />
-      </div>
-      <button
-        type="button"
-        class="search-close"
-        data-search-close
-        aria-label="Close search"
-      >
-        <i class="fa-solid fa-xmark text-[0.8rem]"></i>
-      </button>
-    </div>
-
-    <div class="search-panel-body">
-      <div class="search-results" data-search-results>
-        <div class="search-empty-state">
-          <div class="search-empty-icon">
-            <i class="fa-solid fa-magnifying-glass text-[1rem]"></i>
-          </div>
-          <p class="search-empty-title">Start searching</p>
-          <p class="search-empty-subtitle">
-            Enter keywords to search articles.
-          </p>
-        </div>
-      </div>
-
-      <div class="search-footer-hints">
-        <div class="search-hint-key">
-          <span>↑↓</span>
-          <span>Navigate</span>
-        </div>
-        <div class="search-hint-key">
-          <span>↵</span>
-          <span>Select</span>
-        </div>
-        <div class="search-hint-key">
-          <span>ESC</span>
-          <span>Close</span>
-        </div>
-        <div class="search-hint-key search-hint-right">
-          <span>Ctrl</span><span>K</span>
-          <span>Shortcut</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-    <div class="dock" data-dock>
-  <div class="dock-inner">
-    
-    <div class="dock-panel" data-dock-panel>
-      
-      
-      <button
-        type="button"
-        class="dock-action"
-        data-dock-action="back"
-        aria-label="Go back"
-      >
-        <i class="fa-solid fa-arrow-left text-[0.7rem]"></i>
-      </button>
-      <span class="dock-divider" aria-hidden="true"></span>
-      
-
-      
-      <button
-        type="button"
-        class="dock-action"
-        data-dock-action="search"
-        aria-label="Search"
-        onclick="window.MinimalSearch && window.MinimalSearch.open()"
-      >
-        <i class="fa-solid fa-magnifying-glass text-[0.7rem]"></i>
-      </button>
-
-      
-      <span class="dock-divider" aria-hidden="true"></span>
-
-      
-      <button
-        type="button"
-        class="dock-action"
-        data-dock-action="top"
-        aria-label="Back to top"
-      >
-        <i class="fa-solid fa-arrow-up text-[0.7rem]"></i>
-      </button>
-    </div>
-
-    
-    <button
-      type="button"
-      class="dock-toggle"
-      aria-label="Open quick actions"
-      data-dock-toggle
-    >
-      <span class="dock-toggle-dots"></span>
-    </button>
-  </div>
-</div>
-
-    <script src="/js/main.js" defer></script>
-    <script src="/js/search.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/justified-gallery@3.8.2/dist/js/justifiedGallery.min.js" defer></script>
-    <script src="/js/lightbox.js" defer></script>
-    <script src="/js/gallery.js" defer></script>
-  </body>
+  <a class="to-top hand" href="#top" aria-label="Back to top">↑ top</a>
+  <div class="lightbox" id="lightbox" hidden><img alt=""><button aria-label="Close">×</button></div>
+  
+  <script src="/js/main.min.c4f1afa2c164afb273c54c40fa126f520c65a917f8141893815f46ebb0045845.js" defer></script>
+</body>
 </html>

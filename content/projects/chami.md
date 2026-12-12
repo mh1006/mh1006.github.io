@@ -9,6 +9,8 @@ repo = "https://github.com/mh1006/Chami-HRC_group5"
 repoLabel = "GitHub"
 stack = ["Arduino", "Tangible UI"]
 featured = true
+deskOrder = 3
+cover = "/image/Chami/Chami.jpg"
 +++
 
 ## Product Overview

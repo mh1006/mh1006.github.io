@@ -1,0 +1,19 @@
+{{ define "bodyclass" }}page{{ end }}
+{{ define "main" }}
+<a class="back hand" href="{{ "/" | relURL }}">← back to the desk</a>
+<article class="sheet notes simple">
+  {{ with site.Params.photo }}<span class="polaroid" style="--r:3deg"><img src="{{ partial "imgurl.html" (dict "src" (printf "/%s" .) "width" 500) }}" alt="{{ site.Params.name }}"></span>{{ end }}
+  <h1 class="label-tape">{{ .Title | upper }}</h1>
+  {{ with .Params.subtitle }}<p class="hand big">{{ . }}</p>{{ end }}
+  {{ if eq .Section "" }}{{ with site.Params.intro }}<p class="lede">{{ . }}</p>{{ end }}{{ end }}
+  {{ if eq .Section "" }}
+    {{/* about page: put the school/company and the dates on their own lines */}}
+    {{ $c := replaceRE `</strong>\s*—\s*` "</strong><br>" .Content }}
+    {{ $c = replaceRE `\n<em>` "<br><em>" $c }}
+    <div class="cv">{{ $c | safeHTML }}</div>
+  {{ else }}
+    {{ .Content }}
+  {{ end }}
+</article>
+{{ if eq .Section "" }}{{ partial "links.html" (dict "class" "below-sheet") }}{{ end }}
+{{ end }}

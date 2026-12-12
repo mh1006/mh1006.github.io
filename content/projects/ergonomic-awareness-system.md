@@ -8,6 +8,17 @@ endDate = "2026-04-24"
 repo = "https://github.com/Noisyboy-9/ergonomic_pose_detector"
 repoLabel = "GitHub"
 stack = ["Wearable design", "Fabrication", "Data collection"]
+deskOrder = 4
+cover = "/image/RiskAwarenessWearable/vestFront.jpg"
+
+[[versions]]
+image = "/image/RiskAwarenessWearable/vestIdea.jpg"
+label = "First Prototype"
+note = "Initial setup with exposed wires."
+[[versions]]
+image = "/image/RiskAwarenessWearable/vestFront.jpg"
+label = "Vest Front"
+note = "Adjustable and easy to wear."
 +++
 
 ## Project Overview

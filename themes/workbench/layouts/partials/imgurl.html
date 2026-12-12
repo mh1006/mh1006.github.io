@@ -1,0 +1,15 @@
+{{/* Returns a resized URL for an image under static/image, or the original path. ctx: dict "src" "width" */}}
+{{- $src := .src -}}
+{{- $w := .width | default 800 -}}
+{{- $out := $src -}}
+{{- $p := strings.TrimPrefix "/" $src -}}
+{{- with resources.Get $p -}}
+  {{- if in (slice "image/jpeg" "image/png" "image/webp") .MediaType.Type -}}
+    {{- $img := . | images.Filter images.AutoOrient -}}
+    {{- if gt $img.Width $w -}}
+      {{- $img = $img.Resize (printf "%dx q80" $w) -}}
+    {{- end -}}
+    {{- $out = $img.RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

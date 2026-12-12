@@ -1,0 +1,5 @@
+<nav class="links-bar {{ .class }}">
+  {{ range site.Params.links }}
+    <a class="link-btn" href="{{ .url }}"{{ if hasPrefix .url "http" }} target="_blank" rel="noopener"{{ end }}>{{ .label }}</a>
+  {{ end }}
+</nav>

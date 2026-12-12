@@ -1,640 +1,186 @@
-<!DOCTYPE html>
-<html lang="en"
-  data-cb-collapse-enabled=""
-  data-cb-collapse-default=""
-  data-cb-collapse-lines=""
-  data-cb-collapse-auto-height=""
-  data-cb-collapse-collapsed-height="">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+<!doctype html>
+<html lang="en-us">
+<head>
 	<meta name="generator" content="Hugo 0.155.2"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
-    <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-
-<title>Ming-Hua Hsieh</title>
-
-<meta name="description" content="Ming-Hua Hsieh's personal website" />
-
-
-
-
-  <link rel="icon" type="image/x-icon" href="/icons/photoIcon.png" />
-
-
-
-
-  <link rel="apple-touch-icon" href="/" />
-  <link rel="manifest" href="http://localhost:1313/manifest.webmanifest" />
-    
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ming-Hua Hsieh</title>
+  <meta name="description" content="Ming-Hua Hsieh – HCI designer and maker. Tangible interaction, HRI and prototyping projects.">
+  <link rel="icon" href="/icons/photoIcon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:wght@400;600&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/css/main.min.260a7854630ccf67123d355c1b8da269a68761a5bb0d1408ac6dec57699e39bf.css">
+</head>
+<body id="top" class="home">
   
 
 
-<link rel="stylesheet" href="/css/main.css"> 
 
 
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-  >
-
-
-
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/devicon.min.css"
-  >
-
-
-
-<link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css"
-/>
-
-
-<link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/justified-gallery@3.8.2/dist/css/justifiedGallery.min.css"
-/>
-
-<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
-<script>
-  mermaid.initialize({ theme: "dark" });
-</script>
-
-<script>
-  (function () {
-    try {
-      var stored = localStorage.getItem("theme");
-      var systemDark =
-        window.matchMedia &&
-        window.matchMedia("(prefers-color-scheme: dark)").matches;
-      var defaultTheme =
-        'dark';
-
-      var theme =
-        stored ||
-        (defaultTheme === "dark"
-          ? "dark"
-          : defaultTheme === "light"
-          ? "light"
-          : systemDark
-          ? "dark"
-          : "light");
-
-      document.documentElement.setAttribute("data-theme", theme);
-    } catch (e) {
-      document.documentElement.setAttribute("data-theme", "light");
-    }
-  })();
-</script>
-
-
-
-
-  </head>
-  <body class="min-h-screen bg-bg text-text antialiased">
-    <div class="flex min-h-screen flex-col">
-      <header class="pt-6">
-  <div class="mx-auto max-w-7xl px-4 sm:px-6">
-    
-    <div class="nav-shell">
-      <div class="nav-inner">
-        
-        <a href="/" class="flex items-center gap-2">
-          
-            <div class="flex h-8 w-8 items-center justify-center overflow-hidden rounded-full bg-surface">
-              <img
-                src="/icons/photo.jpg"
-                alt="Ming-Hua Hsieh"
-                class="h-full w-full object-cover"
-              >
-            </div>
-          
-          <span class="text-xs font-semibold tracking-wide">
-            Ming-Hua Hsieh
-          </span>
-        </a>
-
-        <div class="flex items-center gap-2">
-          
-          <nav class="hidden items-center gap-5 md:flex">
-              <a
-                href="/"
-                class="nav-link link-underline flex items-center gap-1 text-text"
-              >
-                
-                  <i class="fa-solid fa-house text-[0.75rem]"></i>
-                
-                <span>Home</span>
-              </a>
-              <a
-                href="/about/"
-                class="nav-link link-underline flex items-center gap-1 "
-              >
-                
-                  <i class="fa-regular fa-user text-[0.75rem]"></i>
-                
-                <span>About</span>
-              </a>
-            
-              <a
-                href="/projects/"
-                class="nav-link link-underline flex items-center gap-1 "
-              >
-                
-                  <i class="fa-regular fa-folder-open text-[0.75rem]"></i>
-                
-                <span>Projects</span>
-              </a>
-              
-          </nav>
-
-          
-          <button
-  type="button"
-  class="theme-toggle"
-  aria-label="Toggle dark mode"
-  data-theme-toggle
->
-  <span data-theme-icon-light style="display: none">
-    
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      class="h-4 w-4"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1.5"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-    >
-      <circle cx="12" cy="12" r="4" />
-      <path
-        d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364-6.364-1.414 1.414M8.05 15.95l-1.414 1.414m0-11.314L8.05 8.05m9.9 9.9-1.414-1.414"
-      />
-    </svg>
-  </span>
-
-  <span data-theme-icon-dark>
-    
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      class="h-4 w-4"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1.5"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-    >
-      <path d="M21 12.79A9 9 0 0 1 12.21 3 7 7 0 1 0 21 12.79z" />
-    </svg>
-  </span>
-</button>
-
-
-          
-          <button
-            type="button"
-            class="ml-1 inline-flex items-center justify-center rounded-full border border-border bg-bg p-2 text-muted shadow-sm hover:text-accent md:hidden"
-            aria-label="Toggle navigation"
-            data-mobile-nav-toggle
-          >
-            <span class="sr-only">Open navigation</span>
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"
-                 stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="4" y1="6" x2="20" y2="6" />
-              <line x1="4" y1="12" x2="20" y2="12" />
-              <line x1="4" y1="18" x2="20" y2="18" />
-            </svg>
-          </button>
-        </div>
-      </div>
+<div class="studio">
+  <div class="me draggable" role="button" tabindex="0" aria-label="Say hi to Ming-Hua (click me, or drag me around)">
+    <div class="me-inner">
+      <div class="me-photo"><img src="/icons/photo-head_hu_b60de79eb9a85449.png" alt="Ming-Hua Hsieh" draggable="false"></div>
+      <svg class="me-body" viewBox="0 0 170 460" aria-hidden="true">
+        <path d="M16,50 C8,110 10,150 20,190" fill="none" stroke="#f0c8a4" stroke-width="15" stroke-linecap="round"/>
+        <circle cx="21" cy="198" r="10" fill="#f0c8a4"/>
+        <g class="arm">
+          <path d="M156,50 C176,78 196,86 214,80" fill="none" stroke="#f0c8a4" stroke-width="15" stroke-linecap="round"/>
+          <circle cx="221" cy="78" r="11" fill="#f0c8a4"/>
+        </g>
+        <path d="M34,166 L44,440 L78,440 L86,178 Z M86,178 L94,440 L128,440 L138,166 Z" fill="#46536b"/>
+        <ellipse cx="58" cy="446" rx="24" ry="10" fill="#2a2a2a"/><ellipse cx="114" cy="446" rx="24" ry="10" fill="#2a2a2a"/>
+        <path d="M22,-1 L151,-1 L142,172 L30,172 Z" fill="#1c1c1c"/>
+        <path d="M22,-1 L3,46 L28,56 L42,18 Z M151,-1 L170,46 L144,56 L130,18 Z" fill="#1c1c1c"/>
+      </svg>
+      <span class="me-hi hand" aria-hidden="true">hi!</span>
     </div>
   </div>
 
+  <div class="scene">
   
-  <div class="mx-auto mt-2 max-w-7xl px-4 sm:px-6 md:hidden">
-    <nav
-      class="hidden rounded-2xl border border-border bg-surface px-4 py-3 text-sm text-muted shadow-md"
-      data-mobile-nav
-    >
+  <section class="wall">
+    <div class="pegboard" aria-hidden="true"></div>
+
+    <div class="name-tape">
+      <h1 class="hand">Ming-Hua Hsieh</h1>
+      <p class="hand">HCI designer who enjoys physical prototyping</p>
+    </div>
+
+    <aside class="sticky-note draggable">
+      <p class="hand note-big">Drag me to a project →<br>I&#39;ll show you around</p>
+    </aside>
+
+    <svg class="tools" viewBox="0 0 300 200" aria-hidden="true">
       
-        <a href="/" class="flex items-center gap-2 py-1.5">
-          
-            <i class="fa-solid fa-house text-[0.8rem]"></i>
-          
-          <span>Home</span>
+      <circle cx="45" cy="12" r="5" fill="#8a6a43"/><circle cx="150" cy="12" r="5" fill="#8a6a43"/><circle cx="250" cy="12" r="5" fill="#8a6a43"/>
+      
+      <rect x="34" y="16" width="22" height="62" rx="9" fill="#e2553b"/>
+      <path d="M38,30 v36 M45,30 v36 M52,30 v36" stroke="#b8402a" stroke-width="2"/>
+      <rect x="40" y="78" width="10" height="8" fill="#3a3a3a"/>
+      <rect x="42" y="86" width="6" height="84" fill="#c4c9ce"/>
+      <path d="M41,170 L49,170 L47.5,186 L42.5,186 Z" fill="#9aa0a6"/>
+      
+      <path d="M150,14 L150,22" stroke="#8a6a43" stroke-width="3"/>
+      <path d="M140,22 C132,50 130,80 142,104 L148,104 C140,80 142,50 150,26 Z" fill="#3f7fb8"/>
+      <path d="M160,22 C168,50 170,80 158,104 L152,104 C160,80 158,50 150,26 Z" fill="#3f7fb8"/>
+      <circle cx="150" cy="112" r="7" fill="#8f969c"/>
+      <path d="M142,112 L144,176 L150,176 L150,118 Z M158,112 L156,176 L150,176 L150,118 Z" fill="#b9bec4" stroke="#7c8288" stroke-width="1"/>
+      <path d="M144,176 L156,176" stroke="#7c8288" stroke-width="1.5"/>
+      
+      <path d="M250,16 L250,30" stroke="#8a6a43" stroke-width="3"/>
+      <rect x="216" y="30" width="68" height="64" rx="16" fill="#f6c445" stroke="#c99a1a" stroke-width="2"/>
+      <circle cx="250" cy="62" r="17" fill="#3a3a3a"/><circle cx="250" cy="62" r="6" fill="#c4c9ce"/>
+      <rect x="276" y="44" width="12" height="18" rx="3" fill="#3a3a3a"/>
+      <path d="M218,86 L218,140 L232,140 L232,86" fill="#fde58a" stroke="#c99a1a" stroke-width="1.5"/>
+      <path d="M218,98 h6 M218,110 h9 M218,122 h6 M218,134 h9" stroke="#3a2c14" stroke-width="1.5"/>
+      <path d="M214,140 L236,140 L236,146 L214,146 Z" fill="#9aa0a6"/>
+    </svg>
+
+    <nav class="tags" aria-label="Links">
+      
+        <a class="tag" style="--r:-6deg" href="/about/">
+          <span class="tag-string" aria-hidden="true"></span>
+          <span class="tag-card">About</span>
         </a>
       
-        <a href="/about/" class="flex items-center gap-2 py-1.5">
-          
-            <i class="fa-regular fa-user text-[0.8rem]"></i>
-          
-          <span>About</span>
+        <a class="tag" style="--r:4deg" href="https://github.com/mh1006" target="_blank" rel="noopener">
+          <span class="tag-string" aria-hidden="true"></span>
+          <span class="tag-card">GitHub</span>
         </a>
       
-        <a href="/projects/" class="flex items-center gap-2 py-1.5">
-          
-            <i class="fa-regular fa-folder-open text-[0.8rem]"></i>
-          
-          <span>Projects</span>
+        <a class="tag" style="--r:-3deg" href="https://www.linkedin.com/in/ming-hua-hsieh-56b91521a/" target="_blank" rel="noopener">
+          <span class="tag-string" aria-hidden="true"></span>
+          <span class="tag-card">LinkedIn</span>
         </a>
-    
+      
+        <a class="tag" style="--r:7deg" href="mailto:minghuah1006@gmail.com">
+          <span class="tag-string" aria-hidden="true"></span>
+          <span class="tag-card">Email</span>
+        </a>
+      
     </nav>
-  </div>
-</header>
-
-
-      <main class="flex-1">
-        
-  <section class="layout-page">
-    <div class="page-int section-stack section-stack--home">
-      
-      
-
-      
-        <div class="grid gap-8 md:grid-cols-[minmax(0,2fr)_minmax(0,1.2fr)] items-start">
-  <div class="space-y-5 animate-fade-up">
-    
-    <div class="flex flex-wrap items-center gap-4">
-      
-        <p class="eyebrow font-medium text-sm text-accent">HCI Designer & Developer</p>
-      
-
-      
-    </div>
-
-    <div class="space-y-2">
-      <h1 class="heading-page text-3xl sm:text-4xl">
-        Hi, I&#39;m Ming-Hua (Minna).
-      </h1>
-      
-    </div>
-
-    
-       <p class="max-w-xl text-sm text-muted">
-        I design and build interactive systems, from user research to working prototypes, with a focus on tangible interaction and physical prototyping. I'm a second-year master's student in the EIT Digital Human-Computer Interaction and Design program at KTH Royal Institute of Technology, after a first year at the University of Twente.
-      </p>
-      <p class="max-w-xl text-sm text-muted">
-        I'm currently looking for a <b>master thesis opportunity for spring 2027</b>.
-      </p>
-    
-
-    
-    <div class="mt-3 flex flex-wrap gap-2 text-[0.7rem] text-muted">
-      
-        <span class="inline-flex items-center gap-1.5 rounded-full border border-border bg-surface/90 px-3 py-1.5">
-          <i class="fa-solid fa-location-dot text-[0.8rem]"></i>
-          <span class="font-medium">Stockholm, Sweden</span>
-        </span>
-    </div>
-
-    
-    
-
-    
-
-  </div>
-
-  
-  
-</div>
-
-    
-
-
-      
-        
-  <div class="space-y-3 animate-fade-up">
-    <div class="space-y-1">
-      <h2 class="heading-section">
-        Selected Work
-      </h2>
-    </div>
-
-    <div class="grid gap-4 md:grid-cols-2">
-      
-       
-<article class="card card-pad card-home card-home--project group">
-  
-  <a href="/projects/cailar-calra/" class="card-home-body">
-    <div class="card-home-header">
-      <div class="card-home-icon">
-        <i class="fa-solid fa-palette"></i>
-      </div>
-
-      <div class="min-w-0">
-        <div class="inline-flex items-center gap-1">
-          <h3 class="truncate text-sm font-semibold tracking-tight group-hover:text-accent">
-            Cailar &amp; Carla
-          </h3>
-          
-            <span class="card-badge">Featured</span>
-          
-        </div>
-
-        
-      </div>
-    </div>   
-      <p class="mt-2 text-xs text-muted">
-        A tangible color-learning product for children, combining a color sensor, a picture book and a mobile app.
-      </p>
-      <p class="mt-1 text-xs text-muted"><b>My role:</b> Project lead; programming and electronics.</p>
-      <div class="mt-3 card-tag-row">
-        <span class="card-tag-pill">🏆 Honorable Mention</span>
-      </div>
-  </a>
-
-  <div class="card-home-footer card-home-footer--buttons">
-    <div class="flex items-center gap-2">
-
-    </div>
-  </div>
-</article>
-
-  
-<article class="card card-pad card-home card-home--project group">
-  
-  <a href="/projects/chami/" class="card-home-body">
-    <div class="card-home-header">
-      <div class="card-home-icon">
-        <i class="fa-solid fa-robot"></i>
-      </div>
-
-      <div class="min-w-0">
-        <div class="inline-flex items-center gap-1">
-          <h3 class="truncate text-sm font-semibold tracking-tight group-hover:text-accent">
-            Chami
-          </h3>
-          
-            <span class="card-badge">Featured</span>
-          
-        </div>
-
-        
-      </div>
-    </div>  
-    <p class="mt-2 text-xs text-muted">
-      An interactive chameleon robot that helps children feel more at ease in hospital waiting rooms.
-     </p>  
-     <p class="mt-1 text-xs text-muted"><b>My role:</b> Textile exterior and tangible interface; co-developed the hardware-software integration.</p>
-  </a>
-
-  
-  <div class="card-home-footer card-home-footer--buttons">
-    <div class="flex items-center gap-2">
-
-    </div>
-  </div>
-</article>
-
-   
-<article class="card card-pad card-home card-home--project group">
-  
-  <a href="/projects/ergonomic-awareness-system/" class="card-home-body">
-    <div class="card-home-header">
-      <div class="card-home-icon">
-        <i class="fa-solid fa-shirt"></i>
-      </div>
-
-      <div class="min-w-0">
-        <div class="inline-flex items-center gap-1">
-          <h3 class="truncate text-sm font-semibold tracking-tight group-hover:text-accent">
-            Ergonomic Risk Awareness System
-          </h3>
-          
-        </div>
-
-        
-      </div>
-    </div>
-    <p class="mt-2 text-xs text-muted">
-      A sensor-based wearable that detects risky postures in real time and alerts workers only when truly necessary.
-     </p>
-         <p class="mt-1 text-xs text-muted"><b>My role:</b> Research, concept development and vest design.</p>
-    <div class="mt-3 card-tag-row">
-      <span class="card-tag-pill">🏆 Best Pervasive System</span>
-    </div>
-  </a>
-
-  
-  <div class="card-home-footer card-home-footer--buttons">
-    <div class="flex items-center gap-2">
-
-    </div>
-  </div>
-</article>
-
-      
-    </div>
-
-      <div class="mt-4 flex flex-wrap items-center gap-3">
-      
-        <a href="/projects/" class="btn-primary">
-          More Projects
-        </a>
-      
-      
-    </div> 
-  </div>
-      
-    </div>
-
-
-  </div>
-
-
-      
-    </div>
   </section>
 
-      </main>
+  
+  <main class="bench" id="desk">
+    <div class="bench-top" aria-hidden="true"></div>
+    <div class="bench-front" aria-hidden="true"></div>
+    <div class="mat" aria-hidden="true"></div>
 
-      <footer class="pb-6 pt-10">
-  <div class="mx-auto max-w-7xl px-4 sm:px-6">
-    <div class="footer-shell">
-      <div class="footer-inner">
-        
-        <div class="space-y-1">
-          <p class="footer-small">
-            &copy; 2026 Ming-Hua Hsieh — All rights
-            reserved.
-          </p>
-
-          <p class="footer-small flex flex-wrap items-center gap-1">
-            <span>Built with</span>
-
-            <a
-              href="https://gohugo.io/"
-              class="footer-link footer-float link-underline"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span>Hugo</span>
-            </a>
-
-            <span>/</span>
-
-            <a
-              href=""
-              class="footer-link footer-float link-underline"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span>Minimal&nbsp;Black</span>
-            </a>
-          </p>
-        </div>
-
-        
-        
-        <div class="footer-links">
-          
-          <a
-            href="https://github.com/mh1006"
-            class="footer-link footer-float link-underline"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class="fa-brands fa-github text-[0.8rem]"></i>
-            <span>GitHub</span>
-          </a>
-          
-          <a
-            href="https://www.linkedin.com/in/ming-hua-hsieh-56b91521a/"
-            class="footer-link footer-float link-underline"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class="fa-brands fa-linkedin-in text-[0.8rem]"></i>
-            <span>LinkedIn</span>
-          </a>
-          <a
-            href="mailto:minghuah1006@gmail.com"
-            class="footer-link footer-float link-underline"
-          >
-            <i class="fa-regular fa-envelope text-[0.8rem]"></i>
-            <span>Email</span>
-          </a>
-
-          
-        </div>
-        
-      </div>
-    </div>
-  </div>
-</footer>
-
-    </div>
-    <div class="search-overlay" data-search-overlay>
-  <div class="search-overlay-backdrop" data-search-close></div>
-
-  <div class="search-panel">
-    <div class="search-panel-header">
-      <div class="search-input-wrap">
-        <i class="fa-solid fa-magnifying-glass text-[0.8rem] text-muted"></i>
-        <input
-          type="search"
-          class="search-input"
-          placeholder="Search posts..."
-          autocomplete="off"
-          data-search-input
-        />
-      </div>
-      <button
-        type="button"
-        class="search-close"
-        data-search-close
-        aria-label="Close search"
-      >
-        <i class="fa-solid fa-xmark text-[0.8rem]"></i>
-      </button>
-    </div>
-
-    <div class="search-panel-body">
-      <div class="search-results" data-search-results>
-        <div class="search-empty-state">
-          <div class="search-empty-icon">
-            <i class="fa-solid fa-magnifying-glass text-[1rem]"></i>
-          </div>
-          <p class="search-empty-title">Start searching</p>
-          <p class="search-empty-subtitle">
-            Enter keywords to search articles.
-          </p>
-        </div>
-      </div>
-
-      <div class="search-footer-hints">
-        <div class="search-hint-key">
-          <span>↑↓</span>
-          <span>Navigate</span>
-        </div>
-        <div class="search-hint-key">
-          <span>↵</span>
-          <span>Select</span>
-        </div>
-        <div class="search-hint-key">
-          <span>ESC</span>
-          <span>Close</span>
-        </div>
-        <div class="search-hint-key search-hint-right">
-          <span>Ctrl</span><span>K</span>
-          <span>Shortcut</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-    <div class="dock" data-dock>
-  <div class="dock-inner">
-    
-    <div class="dock-panel" data-dock-panel>
-      
-
-      
-      <button
-        type="button"
-        class="dock-action"
-        data-dock-action="search"
-        aria-label="Search"
-        onclick="window.MinimalSearch && window.MinimalSearch.open()"
-      >
-        <i class="fa-solid fa-magnifying-glass text-[0.7rem]"></i>
-      </button>
-
-      
-      <span class="dock-divider" aria-hidden="true"></span>
-
-      
-      <button
-        type="button"
-        class="dock-action"
-        data-dock-action="top"
-        aria-label="Back to top"
-      >
-        <i class="fa-solid fa-arrow-up text-[0.7rem]"></i>
-      </button>
-    </div>
+    <div class="pencil draggable" aria-hidden="true"></div>
 
     
-    <button
-      type="button"
-      class="dock-toggle"
-      aria-label="Open quick actions"
-      data-dock-toggle
-    >
-      <span class="dock-toggle-dots"></span>
-    </button>
+      
+      
+      <a class="piece draggable" href="/projects/cailar-calra/"
+         style="--x:9%;--y:10%;--w:20%;--r:-4deg">
+        <span class="tape"></span>
+        <span class="piece-photo"><img src="/image/CarlaCaila/crochet_hu_5efc344d23cb403c.jpg" alt="Cailar &amp; Carla" loading="lazy" draggable="false"></span>
+        <span class="piece-title">Cailar &amp; Carla</span>
+        <span class="hand piece-sub">Bachelor graduation project<br>🏆 Honorable Mention</span>
+      </a>
+    
+      
+      
+      <a class="piece draggable" href="/projects/entity/"
+         style="--x:40%;--y:7%;--w:20%;--r:2deg">
+        <span class="tape"></span>
+        <span class="piece-photo"><img src="/image/Entity/entity_hu_2a3f772faef6d5a7.jpg" alt="The Entity" loading="lazy" draggable="false"></span>
+        <span class="piece-title">The Entity</span>
+        <span class="hand piece-sub">Experience Design · later shown at GOGBOT 2026 by my teammates</span>
+      </a>
+    
+      
+      
+      <a class="piece draggable" href="/projects/chami/"
+         style="--x:71%;--y:11%;--w:20%;--r:4deg">
+        <span class="tape"></span>
+        <span class="piece-photo"><img src="/image/Chami/Chami_hu_67085933ce6d33d7.jpg" alt="Chami" loading="lazy" draggable="false"></span>
+        <span class="piece-title">Chami</span>
+        <span class="hand piece-sub">Human-Robot Communication</span>
+      </a>
+    
+      
+      
+      <a class="piece draggable" href="/projects/ergonomic-awareness-system/"
+         style="--x:11%;--y:52%;--w:20%;--r:3deg">
+        <span class="tape"></span>
+        <span class="piece-photo"><img src="/image/RiskAwarenessWearable/vestFront_hu_45e31752f6df3fd6.jpg" alt="Ergonomic Risk Awareness System" loading="lazy" draggable="false"></span>
+        <span class="piece-title">Ergonomic Risk Awareness System</span>
+        <span class="hand piece-sub">Pervasive Computing<br>🏆 Best Pervasive System</span>
+      </a>
+    
+      
+      
+      <a class="piece draggable" href="/projects/ocean/"
+         style="--x:41%;--y:54%;--w:20%;--r:-2deg">
+        <span class="tape"></span>
+        <span class="piece-photo"><img src="/image/Ocean/finalProduct_hu_4dc0f92dee1c9f54.png" alt="Ocean" loading="lazy" draggable="false"></span>
+        <span class="piece-title">Ocean</span>
+        <span class="hand piece-sub">OpenHCI&#39;23<br>🏆 Best Research Award</span>
+      </a>
+    
+      
+      
+      <a class="piece draggable" href="/projects/slime-strategy/"
+         style="--x:70%;--y:51%;--w:20%;--r:-3deg">
+        <span class="tape"></span>
+        <span class="piece-photo"><img src="/image/SlimeStrategy/startMenu_hu_4c80147f7c66b28d.png" alt="Slime Strategy" loading="lazy" draggable="false"></span>
+        <span class="piece-title">Slime Strategy</span>
+        <span class="hand piece-sub">Video Game Making<br>🏆 1st of 12 teams</span>
+      </a>
+    
+  </main>
   </div>
+  <p class="studio-foot">© 2026 Ming-Hua Hsieh</p>
 </div>
 
-    <script src="/js/main.js" defer></script>
-    <script src="/js/search.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/justified-gallery@3.8.2/dist/js/justifiedGallery.min.js" defer></script>
-    <script src="/js/lightbox.js" defer></script>
-    <script src="/js/gallery.js" defer></script>
-  </body>
+  
+  <div class="lightbox" id="lightbox" hidden><img alt=""><button aria-label="Close">×</button></div>
+  
+  <script src="/js/main.min.c4f1afa2c164afb273c54c40fa126f520c65a917f8141893815f46ebb0045845.js" defer></script>
+</body>
 </html>
